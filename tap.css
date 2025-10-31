@@ -1,0 +1,40 @@
+body{
+    background-color: aliceblue;
+    
+}
+.port h1{
+     color:blueviolet;
+     font-size: 10px;
+     font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, ;
+     text-align: center;
+
+}
+.port p{
+     font-size: 1.2rem; 
+           max-width: 800px;
+           margin: 0 auto 30px;
+}
+.port h2{
+   color:blueviolet;
+     font-size: 10px;
+     font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, ;
+     text-align: center;
+ 
+}
+.style{
+    color: blanchedalmond;
+}
+header{
+    background-color: white;
+            box-shadow: var(--shadow);
+            position: fixed;
+            width: 100%;
+            top: 0;
+            z-index: 1000;
+}
+.root{
+    border-color: aqua;
+    border: 1px dashed;
+}
+
+  
